@@ -43,7 +43,7 @@ group :development, :test do
 end
 
 gem "dotenv"
-gem "telegram-bot-ruby", "~> 2.1"
+gem "telegram-bot-ruby", "~> 2.5"
 gem "sidekiq"
 gem "ruby-openai"
 gem "open-weather-ruby-client"
